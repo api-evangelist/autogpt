@@ -949,6 +949,12 @@ common:
     url: security/autogpt-domain-security.yml
   - type: FinOps
     url: finops/autogpt-finops.yml
+  - type: UsageTerms
+    url: terms/autogpt-terms-of-service.yml
+  - type: DataProcessing
+    url: privacy/autogpt-privacy-policy.yml
+  - type: Eligibility
+    url: eligibility/autogpt-eligibility.yml
 x-enrichment:
   date: '2026-08-29'
   status: enriched
